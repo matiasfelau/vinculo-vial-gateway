@@ -5,7 +5,7 @@
 # Kong, no hay nada que compilar ni que copiar a una imagen mínima. Multi-stage
 # acá sólo agregaría ruido.
 # ─────────────────────────────────────────────────────────────────────────────
-FROM kong:3.7
+FROM kong:3.9
 
 USER root
 
