@@ -5,7 +5,7 @@
 # sobre el runtime real de OpenResty (`ngx.*`, `resty.openssl`, LuaJIT) en vez
 # de mockearlo. Busted se ejecuta a través de `resty`, sin levantar Kong.
 # ─────────────────────────────────────────────────────────────────────────────
-FROM kong:3.7
+FROM kong:3.8
 
 USER root
 
